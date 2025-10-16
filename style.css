@@ -1,0 +1,58 @@
+body{
+    background: linear-gradient(to right,
+    rgb(0, 217, 255),
+    rgb(0, 173, 204),
+    rgb(0, 134, 158),
+    rgb(0, 94, 110),
+    rgb(0, 68, 80),
+    rgb(0, 94, 110),
+    rgb(0, 134, 158),
+    rgb(0, 173, 204),
+    rgb(0, 217, 255));
+
+    color:white;
+    text-align: center;
+    font-size: 24px;
+    font-style: oblique;
+}
+
+a{
+    text-decoration: none;
+    color:white;
+    margin-right: 8px;
+    text-align: center;
+}
+
+a:hover{
+    background-color: rgba(0, 153, 255);
+    padding: 4px;
+    border-radius: 8px;
+}
+
+.map iframe{
+    width: 300px;
+    height: 600px;
+    border: solid 1px white;
+    border-radius: 8px;
+}
+
+.vid1 iframe, .vid2 iframe{
+    width: 200px;
+    height: 200px;
+    border: solid 1px;
+    border-radius: 8px;
+}
+
+.foto1 img, .foto2 img{
+    width: 300px;
+    height: 300px;
+    border: solid 1px ;
+    border-radius: 8px;
+}
+
+.foto3 img{
+    width: 400px;
+    height: 300px;
+    border: solid 1px;
+    border-radius: 16px;
+}
